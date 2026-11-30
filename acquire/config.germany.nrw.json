@@ -1,7 +1,7 @@
 {
   "country": "germany",
   "region": "nrw",
-  "aoi": "test_masks/study_area_bigger.gpkg",
+  "aoi": "country_masks/Germany_NRW.gpkg",
   "layer": null,
   "qgis_root": "C:/Program Files/QGIS 3.40.11",
   "cache_root": "data",
