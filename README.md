@@ -69,6 +69,12 @@ Tests run offline on small synthetic data:
 To build the report, run `typst compile report/main.typ`.
 
 ## Licence
-
+ 
 Report and slides (`report/` and both PDFs) are licensed under [CC BY 4.0](LICENSE-REPORT). 
-Code and everything else are licensed under [MIT](LICENSE).
+Code and documentation are licensed under [MIT](LICENSE).
+ 
+Third-party material in the repository includes:
+ 
+- Region outlines in `process/masks/`: © OpenStreetMap contributors, available under the [Open Database License](https://opendatacommons.org/licenses/odbl/).
+- Rhine catchment (`rhine.gpkg`) and the Netherlands and NRW outlines: [HydroBASINS](https://www.hydrosheds.org/page/hydrobasins), under the HydroSHEDS licence agreement. Lehner, B. & Grill, G. (2013). Global river hydrography and network routing: baseline data and new approaches to study the world's large river systems. *Hydrological Processes*, 27(15), 2171–2186. https://doi.org/10.1002/hyp.9740
+- Water masks in `process/water-masks/`: baseline surface-water class (2000–2004) from the UNEP [Freshwater Ecosystems Explorer](https://www.sdg661.app/), produced under the Copernicus Programme. Source: EC JRC/Google. Pekel, J.-F., Cottam, A., Gorelick, N. & Belward, A. S. (2016). High-resolution mapping of global surface water and its long-term changes. *Nature*, 540, 418–422. https://doi.org/10.1038/nature20584

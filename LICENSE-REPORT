@@ -1,22 +1,3 @@
-The report and slides of this project, meaning the Typst sources and figures
-in report/, geoit1501-2026-Rhine-DEM-Report.pdf and
-geoit1501-2026-Rhine-DEM-Slides.pdf, are
-
-    Copyright (c) 2026 Artemi Kurski, Arda Baysal, Ruben Vons
-
-and licensed under the Creative Commons Attribution 4.0 International
-licence (CC BY 4.0). The full text of the licence follows below.
-
-Third-party material in the report and slides is not covered by this
-licence and stays under its owners' terms. This includes Google Earth,
-Google Maps and Google Street View imagery, Esri aerial imagery, the Rhine
-catchment maps from the ICPR and Wikimedia Commons, the TU Delft, Deltares
-and Rijkswaterstaat logos, and any other third-party images.
-
-The code is licensed separately under the MIT License; see LICENSE.
-
-=======================================================================
-
 Attribution 4.0 International
 
 =======================================================================
